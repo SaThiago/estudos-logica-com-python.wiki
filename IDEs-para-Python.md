@@ -13,9 +13,9 @@ Uma IDE combina várias funcionalidades essenciais para o desenvolvimento, como:
 1. PyCharm
 - Descrição: Uma das IDEs mais populares para Python, desenvolvida pela JetBrains.
 - Recursos principais:
--  Depurador poderoso.
--  Suporte a frameworks como Django e Flask.
--  Refatoração de código.
+ - Depurador poderoso.
+ - Suporte a frameworks como Django e Flask.
+ - Refatoração de código.
 - Ideal para: Desenvolvimento profissional e projetos complexos.
 2. VS Code (Visual Studio Code)
 - Descrição: Um editor de código leve e altamente configurável, criado pela Microsoft.
