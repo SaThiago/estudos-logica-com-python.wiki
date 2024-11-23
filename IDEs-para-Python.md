@@ -41,9 +41,9 @@ Uma IDE combina várias funcionalidades essenciais para o desenvolvimento, como:
 5. Spyder
 - Descrição: Uma IDE projetada para análise científica e engenharia de dados.
 - Recursos principais:
- -Integração com bibliotecas científicas.
- -Ferramentas para depuração e análise de variáveis.
- -Interface similar ao MATLAB.
+-  Integração com bibliotecas científicas.
+-  Ferramentas para depuração e análise de variáveis.
+-  Interface similar ao MATLAB.
 - Ideal para: Cientistas e engenheiros.
 
 ## Como escolher a melhor IDE para você?
