@@ -41,20 +41,20 @@ Uma IDE combina várias funcionalidades essenciais para o desenvolvimento, como:
 5. Spyder
 - Descrição: Uma IDE projetada para análise científica e engenharia de dados.
 - Recursos principais:
--  Integração com bibliotecas científicas.
--  Ferramentas para depuração e análise de variáveis.
--  Interface similar ao MATLAB.
+ -Integração com bibliotecas científicas.
+ -Ferramentas para depuração e análise de variáveis.
+ -Interface similar ao MATLAB.
 - Ideal para: Cientistas e engenheiros.
 
 ## Como escolher a melhor IDE para você?
-- Considere:
--  Seu nível de experiência:
+#### Considere:
+##### Seu nível de experiência:
 -   Iniciantes: Thonny ou Jupyter Notebook.
 -   Intermediários/Avançados: PyCharm ou VS Code.
--  Objetivo do projeto:
+##### Objetivo do projeto:
 -   Análise de dados: Jupyter Notebook ou Spyder.
 -   Desenvolvimento web: PyCharm ou VS Code.
--  Preferência pessoal: Teste algumas opções para encontrar a que mais combina com seu estilo.
+##### Preferência pessoal: Teste algumas opções para encontrar a que mais combina com seu estilo.
 
 ## Conclusão
 Cada IDE possui características únicas que atendem a diferentes necessidades. Escolher a IDE certa pode melhorar sua produtividade e facilitar o desenvolvimento de projetos Python.
